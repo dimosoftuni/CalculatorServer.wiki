@@ -1,0 +1,3 @@
+Welcome to the CalculatorServer wiki!
+
+There are four methods....
